@@ -8,6 +8,9 @@
     "start": "next start"
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.108.7",
+    "@tanstack/react-query-devtools": "^5.108.7",
+    "lucide-react": "^1.91.0",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
